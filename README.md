@@ -1,33 +1,31 @@
 ![David Munuo • Data Scientist, Developer and Founder • MastermindNetm](./banner.svg)
 
-# Karibu, I'm David 👋
+I'm a **Data Scientist and Full-Stack Developer** based in Dar es Salaam, Tanzania. I build machine learning models and turn their predictions into dashboards and web apps people can use.
 
-I'm a third-year **Data Science student at EASTC** in Dar es Salaam, Tanzania, and the founder of **PharmaSight POS** and **ChuoNest**. I build tools for people who need to make decisions from data, from pharmacy owners tracking sales to analysts reviewing mobile money transactions.
+- 🎓 Third-year Data Science student at **EASTC**
+- 🚀 Founder of **PharmaSight POS** and **ChuoNest**
+- 📊 Interested in fraud detection, revenue forecasting and business analytics
+- 💻 Former ICT intern at **TMDA**
+- 🤝 Open to freelance work and data science collaborations
 
-**Currently building** · I'm preparing PharmaSight POS for its first customers. Next up is a campus pilot for ChuoNest.
+### Skills
 
-## Selected projects
+![Python, R, scikit-learn, PostgreSQL, MySQL, Git, Docker, Linux, FastAPI, JavaScript, TypeScript, React, Next.js](https://skillicons.dev/icons?i=python,r,sklearn,postgres,mysql,git,docker,linux,fastapi,js,ts,react,nextjs&perline=13&theme=dark)
 
-| Project | What it does |
-| :--- | :--- |
-| **PharmaSight POS** | Helps pharmacy teams record sales and track stock. |
-| **ChuoNest** | Connects university students with campus sellers, services and opportunities. |
-| [**Mobile Money Fraud Detection**](https://github.com/davies-tz/MOBILE_MONEY_FRAUD_DETECTION_SYSTEM) | Estimates transaction risk and explains which factors flagged a payment for review. |
-| [**Revenue Forecasting**](https://github.com/davies-tz/TANZANIA-MOBILE-MONEY-REVENUE-FORECASTING-SYSTEMs) | Compares linear regression and decision trees for daily mobile money revenue in Tanzania. |
-| **KILIFAIR Navigator** | Helps visitors find exhibitors and plan a route to their booths. |
-| [**Sanctuary OS**](https://github.com/davies-tz/Church-ERP) | Brings membership, finance and event records together for church administrators. |
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-## Tools I use
+### Data Science Projects
 
-![Python, R, scikit-learn, PostgreSQL, JavaScript, TypeScript, React, Next.js, FastAPI, Docker, Linux and Git](https://skillicons.dev/icons?i=python,r,sklearn,postgres,js,ts,react,nextjs,fastapi,docker,linux,git&perline=6)
+**[Mobile Money Fraud Detection](https://github.com/davies-tz/MOBILE_MONEY_FRAUD_DETECTION_SYSTEM)**  
+A Streamlit dashboard that flags risky transactions and explains the factors behind each score.
 
-I use **pandas, SQL and Excel** to clean and explore data, then **Power BI or Streamlit** to share the results.
+**[Tanzania Mobile Money Revenue Forecasting](https://github.com/davies-tz/TANZANIA-MOBILE-MONEY-REVENUE-FORECASTING-SYSTEMs)**  
+I compare linear regression and decision trees using MAE, MSE and R² to evaluate daily revenue forecasts.
 
-## Experience & milestones
+### Connect
 
-- **Tanzania Medicines and Medical Devices Authority (TMDA)** · During my ICT internship, I supported office networks, helped staff troubleshoot computers and prepared maintenance reports in Excel.
-- **GitHub achievements** · [Pull Shark](https://github.com/davies-tz?achievement=pull-shark&tab=achievements) · [Quickdraw](https://github.com/davies-tz?achievement=quickdraw&tab=achievements)
+[![GitHub](https://img.shields.io/badge/GitHub-davies--tz-181717?style=for-the-badge&logo=github)](https://github.com/davies-tz/) [![Collaborate](https://img.shields.io/badge/Let's_collaborate-CCFF00?style=for-the-badge&logo=github&logoColor=black)](https://github.com/davies-tz/davies-tz/issues/new)
 
-## Let's work together
+### My GitHub Stats
 
-Open to freelance projects and part-time roles in data analysis, machine learning and web development. For a project question or collaboration idea, [start a conversation here](https://github.com/davies-tz/davies-tz/issues/new). Issues are public, so please keep client data private.
+<img src="https://github-readme-stats.vercel.app/api?username=davies-tz&show_icons=true&hide_border=true&bg_color=101419&title_color=ccff00&text_color=ebeff3&icon_color=ccff00" width="54%" alt="David's GitHub stats"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davies-tz&layout=compact&hide_border=true&bg_color=101419&title_color=ccff00&text_color=ebeff3&icon_color=ccff00" width="42%" alt="Languages in public repositories">
