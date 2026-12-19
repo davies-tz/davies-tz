@@ -36,7 +36,7 @@ I'm a **Data Scientist and Full-Stack Developer** based in Dar es Salaam, Tanzan
 
 ### GitHub Commits Graph
 
-[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=davies-tz&theme=tokyo-night)](https://github.com/davies-tz)
+[View my contributions over the past year ↓](https://github.com/davies-tz#js-contribution-activity-description)
 
 ### 🧪 Mobile Money Fraud Scorer
 
