@@ -2,50 +2,41 @@
 
 ## Hey there 👋 I'm David Munuo
 
-I'm a **Data Scientist and Full-Stack Developer** based in Dar es Salaam, Tanzania. I build machine learning models and turn their predictions into dashboards and web apps people can use.
+I'm a **Data Scientist and Full-Stack Developer** building tools for Tanzanian businesses. I use machine learning to flag unusual mobile money transactions and forecast daily revenue.
 
-- 🎓 Third-year Data Science student at **EASTC**
+- 🎓 Third-year Data Science student at **EASTC** · Former ICT intern at **TMDA**
+- 🌍 Based in Dar es Salaam, Tanzania
 - 🚀 Founder of **PharmaSight POS** and **ChuoNest**
-- 📊 Focused on fraud detection, revenue forecasting and business analytics
-- 💻 Former ICT intern at **TMDA**
-- 🤝 Open to freelance work and collaborations in **Python, machine learning, FastAPI and Next.js**
-- ⚡ What keeps me up at night? Turning raw data into tools for Tanzanian businesses.
+- 🖥️ Explore my [M.U.N.U.O portfolio](https://munuo-platform.safemural1.chatgpt.site)
+- 🤝 Open to freelance work and collaborations in data science and web development
 
 ### Skills
 
-![Python, R, scikit-learn, PostgreSQL, MySQL, Git, Docker, Linux, FastAPI, JavaScript, TypeScript, React, Next.js and Tailwind CSS](https://skillicons.dev/icons?i=python,r,sklearn,postgres,mysql,git,docker,linux,fastapi,js,ts,react,nextjs,tailwind)
+<img src="https://skillicons.dev/icons?i=python,r,sklearn,postgres,mysql,git,docker,linux,fastapi,js,ts,react,nextjs,tailwind" height="36" alt="Python, R, scikit-learn, PostgreSQL, MySQL, Git, Docker, Linux, FastAPI, JavaScript, TypeScript, React, Next.js and Tailwind CSS">
 
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Data Science Projects
-
-- 📊 **[Mobile Money Fraud Detection](https://github.com/davies-tz/MOBILE_MONEY_FRAUD_DETECTION_SYSTEM)** — A Streamlit dashboard flags risky transactions and explains the factors behind each score.
-- 📈 **[Tanzania Mobile Money Revenue Forecasting](https://github.com/davies-tz/TANZANIA-MOBILE-MONEY-REVENUE-FORECASTING-SYSTEMs)** — I compare linear regression and decision trees using MAE, MSE and R² to evaluate daily revenue forecasts.
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ### Socials
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davies-tz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davies-munuo/)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/davies-munuo/) [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/davies-tz)
 
-### My GitHub Stats
+### Live Projects
 
-<img src="https://github-readme-stats.vercel.app/api?username=davies-tz&show_icons=true&theme=tokyonight" alt="David's GitHub stats" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davies-tz&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+[![PharmaSight POS](https://img.shields.io/badge/PharmaSight_POS-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://pharmac.kesug.com/index.php?r=site%2Findex#home)
+[![ChuoNest](https://img.shields.io/badge/ChuoNest-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://chuonest-demo-6m3u.onrender.com/sw)
+[![Real Estate](https://img.shields.io/badge/Real_Estate-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://mastermind-real-estate.onrender.com)
+[![KILIFAIR](https://img.shields.io/badge/KILIFAIR-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://kilifair-2026-navigator.vercel.app/)
 
-### GitHub Commits Graph
-
-[View my contributions over the past year ↓](https://github.com/davies-tz#js-contribution-activity-description)
-
-### 🧪 Mobile Money Fraud Scorer
-
-A customer withdraws **TZS 4,850,000** at 2 a.m., leaving just **TZS 50,000**. What would trigger a review?
+**Data science** · [Fraud detection](https://github.com/davies-tz/MOBILE_MONEY_FRAUD_DETECTION_SYSTEM) · [Revenue forecasting](https://github.com/davies-tz/TANZANIA-MOBILE-MONEY-REVENUE-FORECASTING-SYSTEMs)  
+**Business systems** · [Church ERP](https://github.com/davies-tz/Church-ERP) · [Microfinance](https://github.com/davies-tz/Microfonance)
 
 <details>
-<summary>View the Python example and simulated result</summary>
+<summary>🧪 Mobile money fraud scoring · Python example</summary>
 
-This illustrative example uses a fictional transaction and a simulated score. The README does not run a live model.
+A customer withdraws TZS 4,850,000 at 2 a.m. and leaves TZS 50,000 in the account. This example uses a simulated risk score.
 
 ```python
 from fraud_model import RiskScorer
@@ -75,13 +66,8 @@ print(model.predict(tx))
 
 </details>
 
-### 🚀 Featured Products & Platforms
+### My GitHub Stats
 
-| Platform | What it does | Status / Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **PharmaSight POS** | Pharmacy sales and inventory management with barcode scanning, drug search and English/Swahili support. | Live · PHP · MySQL | [Visit site](https://pharmac.kesug.com/index.php?r=site%2Findex#home) |
-| **ChuoNest** | Connects Tanzanian university students with campus sellers and services. *Usipoteze muda mtaani. Kila kitu kipo hapa.* | Active · Full-stack | — |
-| **MASTERMIND Real Estate** | Tracks property listings, rental requests and sales with role-based access and Excel reports. | Active · Full-stack | — |
-| **KILIFAIR Navigator** | Helps visitors find exhibitors, navigate venues and explore event schedules. | Active · Web app | — |
-| **Church-ERP** | Manages church membership, administration and financial records. | Active · ERP | [GitHub](https://github.com/davies-tz/Church-ERP) |
-| **Microfinance System** | Tracks loans, clients and microfinance operations. | Active · FinTech | [GitHub](https://github.com/davies-tz/Microfonance) |
+<img src="https://github-readme-stats.vercel.app/api?username=davies-tz&show_icons=true&theme=tokyonight" alt="David's GitHub stats" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davies-tz&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+
+[View contribution history ↓](https://github.com/davies-tz#js-contribution-activity-description)
