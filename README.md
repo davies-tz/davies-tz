@@ -71,6 +71,26 @@ print(model.predict(tx))
 
 ### My GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=davies-tz&show_icons=true&theme=tokyonight" alt="David's GitHub stats" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davies-tz&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=davies-tz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161b22&title_color=00b4d8&icon_color=00b4d8&ring_color=00b4d8&text_color=e6edf3" width="85%" alt="David's GitHub Stats" />
+</p>
 
-[View contribution history ↓](https://github.com/davies-tz#js-contribution-activity-description)
+<br />
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=davies-tz&theme=tokyonight&hide_border=true&background=161b22&ring=00b4d8&fire=00b4d8&currStreakLabel=00b4d8&sideNums=e6edf3&currStreakNum=e6edf3&dates=8b949e" width="85%" alt="David's GitHub Streak" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davies-tz&layout=compact&theme=tokyonight&hide_border=true&bg_color=161b22&title_color=00b4d8&text_color=e6edf3" width="85%" alt="Top Languages" />
+</p>
+
+<br />
+
+### GitHub Commits Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davies-tz&bg_color=161b22&color=00b4d8&line=00b4d8&point=e6edf3&area=true&hide_border=true&radius=8" width="95%" alt="GitHub Commits Graph" />
+</p>
