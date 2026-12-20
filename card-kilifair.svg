@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="142" viewBox="0 0 312 142">
+<g transform="translate(6 6)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M12 23Q-4 3 12 2Q28 3 12 23ZM15 10a3 3 0 1 0-6 0a3 3 0 1 0 6 0" stroke="#73dac8" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">KILIFAIR</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Exhibitor maps &amp; routing</text></g>
+</svg>
