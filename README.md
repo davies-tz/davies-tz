@@ -92,5 +92,5 @@ print(model.predict(tx))
 ### GitHub Commits Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davies-tz&bg_color=161b22&color=00b4d8&line=00b4d8&point=e6edf3&area=true&hide_border=true&radius=8" width="95%" alt="GitHub Commits Graph" />
+  <img src="./commit-graph.svg" width="95%" alt="GitHub Commits Graph" />
 </p>
