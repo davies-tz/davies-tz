@@ -1,0 +1,79 @@
+name: Daily commit graph
+on:
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/commit-graph.yml']
+
+permissions:
+  contents: write
+
+concurrency: daily-commit-graph
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Draw 30 completed days in East Africa Time
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          import datetime as dt
+          import json, os, urllib.request, pathlib
+          from zoneinfo import ZoneInfo
+          
+          today = dt.datetime.now(ZoneInfo("Africa/Dar_es_Salaam")).date()
+          days = [today - dt.timedelta(days=i) for i in range(30, 0, -1)]
+          fields = []
+          for i, day in enumerate(days):
+              fields.append(f'd{i}: contributionsCollection(from:"{day}T00:00:00+03:00", to:"{day}T23:59:59+03:00") {{ totalCommitContributions }}')
+          query = '{ user(login:"davies-tz") { ' + ' '.join(fields) + ' } }'
+          req = urllib.request.Request("https://api.github.com/graphql",
+              data=json.dumps({"query":query}).encode(),
+              headers={"Authorization":"Bearer " + os.environ["GH_TOKEN"], "Content-Type":"application/json"})
+          with urllib.request.urlopen(req, timeout=60) as resp:
+              payload = json.load(resp)
+          if payload.get("errors"):
+              raise RuntimeError(payload["errors"])
+          values = [payload["data"]["user"][f"d{i}"]["totalCommitContributions"] for i in range(30)]
+          step = max(1, (max(values)+3)//4)
+          pts = [(56+29*i, 246-36*v/step) for i,v in enumerate(values)]
+          line = " ".join(f"{x},{y:g}" for x,y in pts)
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="952" height="306" viewBox="0 0 952 306" font-family="Arial,sans-serif">',
+              f'<title>{sum(values)} public commit contributions over 30 days ending {days[-1]}</title>',
+              '<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#00b4d8" stop-opacity=".45"/><stop offset="1" stop-color="#00b4d8" stop-opacity=".02"/></linearGradient></defs>',
+              '<rect width="952" height="306" rx="14" fill="#161b22"/>']
+          def label(x,y,s,size=15,color="#b0becd",anchor="middle"):
+              svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" text-anchor="{anchor}">{s}</text>')
+          label(34,43,f"{sum(values)} commits",28,"#e6edf3","start")
+          label(34,70,"Public commit contributions · 30 days · EAT",16,"#b0becd","start")
+          label(914,44,f"{days[0]:%d %b %Y} – {days[-1]:%d %b %Y}",18,"#27cbea","end")
+          label(914,70,f"{sum(v>0 for v in values)} active days",16,"#b0becd","end")
+          for k in range(5):
+              y = 246-36*k
+              label(40,y+5,k*step,14,anchor="end")
+              svg.append(f'<path d="M56 {y}H897" stroke="#303c49"/>')
+          svg += [f'<polygon points="56,246 {line} 897,246" fill="url(#fill)"/>',
+                  f'<polyline points="{line}" stroke="#00b4d8" stroke-width="3" stroke-linejoin="round" fill="none"/>']
+          for i,(x,y) in enumerate(pts):
+              svg.append(f'<circle cx="{x}" cy="{y:g}" r="3.6" fill="#e6edf3" stroke="#00b4d8"><title>{days[i]} · {values[i]}</title></circle>')
+              if i in (0,5,10,15,20,25,29):
+                  label(x,278,days[i].strftime("%d %b"))
+          svg.append("</svg>")
+          pathlib.Path("commit-graph.svg").write_text("\n".join(svg)+"\n")
+          print(days[-1], sum(values), "commit contributions")
+      - name: Publish updated graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add commit-graph.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public commit graph"
+            git push origin HEAD:main
+          fi
