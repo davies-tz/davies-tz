@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="142" viewBox="0 0 312 142">
+<g transform="translate(6 6)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M12 1v8M9 4h6M2 16l10-7 10 7M5 14v8h14v-8M12 22v-5" stroke="#73dac8" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">Church ERP</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Membership &amp; finance</text></g>
+</svg>
