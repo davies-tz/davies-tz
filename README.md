@@ -27,7 +27,7 @@ I'm a **Data Scientist and Full-Stack Developer** building tools for Tanzanian b
 
 <p align="center">
 <a href="https://pharmac.kesug.com/index.php?r=site%2Findex#home"><img src="./card-pharmasight.svg" width="33%" alt="PharmaSight POS" /></a><a href="https://chuonest-demo-6m3u.onrender.com/sw"><img src="./card-chuonest.svg" width="33%" alt="ChuoNest" /></a><a href="https://mastermind-real-estate.onrender.com/"><img src="./card-real-estate.svg" width="33%" alt="Real Estate" /></a><br />
-<a href="https://kilifair-2026-navigator.vercel.app/"><img src="./card-kilifair.svg" width="33%" alt="KILIFAIR" /></a><a href="https://github.com/davies-tz/Microfonance"><img src="./card-microfinance.svg" width="33%" alt="Microfinance" /></a><a href="https://github.com/davies-tz/Church-ERP"><img src="./card-church-erp.svg" width="33%" alt="Church ERP" /></a>
+<a href="https://kilifair-2026-navigator-algxusmzr-davies-projects2.vercel.app/"><img src="./card-kilifair.svg" width="33%" alt="KILIFAIR" /></a><a href="https://microfonance.vercel.app/"><img src="./card-microfinance.svg" width="33%" alt="Microfinance" /></a><a href="https://github.com/davies-tz/Church-ERP"><img src="./card-church-erp.svg" width="33%" alt="Church ERP" /></a>
 </p>
 
 <details>
