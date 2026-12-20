@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="142" viewBox="0 0 312 142">
+<g transform="translate(6 6)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M1 11L12 2l11 9M4 9v13h6v-8h4v8h6V9" stroke="#82aaff" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">Real Estate</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Listings &amp; rental requests</text></g>
+</svg>
