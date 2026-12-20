@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="302" viewBox="0 0 960 302">
+<title>David Munuo — Development and Business Intelligence</title>
+<rect width="960" height="302" rx="18" fill="#0f111a"/>
+<a xlink:href="https://pharmac.kesug.com/index.php?r=site%2Findex#home"><g transform="translate(18 16)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M8 1h8v7h7v8h-7v7H8v-7H1V8h7Z" stroke="#82aaff" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">PharmaSight POS</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Pharmacy sales &amp; inventory</text></g></a>
+<a xlink:href="https://chuonest-demo-6m3u.onrender.com/sw"><g transform="translate(330 16)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M1 9l11-6 11 6-11 6z M5 12v6q7 6 14 0v-6 M23 9v9" stroke="#73dac8" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">ChuoNest</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Campus marketplace</text></g></a>
+<a xlink:href="https://mastermind-real-estate.onrender.com/"><g transform="translate(642 16)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M1 11L12 2l11 9M4 9v13h6v-8h4v8h6V9" stroke="#82aaff" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">Real Estate</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Listings &amp; rental requests</text></g></a>
+<a xlink:href="https://kilifair-2026-navigator.vercel.app/"><g transform="translate(18 156)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M12 23Q-4 3 12 2Q28 3 12 23ZM15 10a3 3 0 1 0-6 0a3 3 0 1 0 6 0" stroke="#73dac8" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">KILIFAIR</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Exhibitor maps &amp; routing</text></g></a>
+<a xlink:href="https://github.com/davies-tz/Microfonance"><g transform="translate(330 156)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M2 22h20M4 18v-5h3v5zM11 18V8h3v10zM18 18V2h3v16z" stroke="#82aaff" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">Microfinance</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Loans &amp; client records</text></g></a>
+<a xlink:href="https://github.com/davies-tz/Church-ERP"><g transform="translate(642 156)" font-family="Arial,sans-serif">
+<rect width="300" height="130" rx="12" fill="#1a1b27" stroke="#343b57"/>
+<path transform="translate(20 17)" d="M12 1v8M9 4h6M2 16l10-7 10 7M5 14v8h14v-8M12 22v-5" stroke="#73dac8" fill="none" stroke-linejoin="round" stroke-width="2"/>
+<path d="M264 34l13-13m-11 0h11v11" stroke="#9aa5ce" stroke-width="2" fill="none"/>
+<text x="20" y="76" font-size="24" font-weight="700" fill="#eef2ff">Church ERP</text>
+<text x="20" y="105" font-size="18" fill="#b1bfdf">Membership &amp; finance</text></g></a>
+</svg>
