@@ -23,15 +23,18 @@ I'm a **Data Scientist and Full-Stack Developer** building tools for Tanzanian b
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/davies-munuo/) [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/davies-tz)
 
-### Live Projects
+### Dev & Business Intelligence Projects
 
-[![PharmaSight POS](https://img.shields.io/badge/PharmaSight_POS-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://pharmac.kesug.com/index.php?r=site%2Findex#home)
-[![ChuoNest](https://img.shields.io/badge/ChuoNest-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://chuonest-demo-6m3u.onrender.com/sw)
-[![Real Estate](https://img.shields.io/badge/Real_Estate-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://mastermind-real-estate.onrender.com)
-[![KILIFAIR](https://img.shields.io/badge/KILIFAIR-172434?style=for-the-badge&logo=googlechrome&logoColor=CCFF00)](https://kilifair-2026-navigator.vercel.app/)
+<img src="./projects-frame.svg" alt="PharmaSight POS, ChuoNest, Real Estate, KILIFAIR, Microfinance and Church ERP" width="100%" />
 
-**Data science** · [Fraud detection](https://github.com/davies-tz/MOBILE_MONEY_FRAUD_DETECTION_SYSTEM) · [Revenue forecasting](https://github.com/davies-tz/TANZANIA-MOBILE-MONEY-REVENUE-FORECASTING-SYSTEMs)  
-**Business systems** · [Church ERP](https://github.com/davies-tz/Church-ERP) · [Microfinance](https://github.com/davies-tz/Microfonance)
+<p align="center">
+<a href="https://pharmac.kesug.com/index.php?r=site%2Findex#home">🌐 PharmaSight POS</a> &nbsp;·&nbsp;
+<a href="https://chuonest-demo-6m3u.onrender.com/sw">🌐 ChuoNest</a> &nbsp;·&nbsp;
+<a href="https://mastermind-real-estate.onrender.com/">🌐 Real Estate</a> &nbsp;·&nbsp;
+<a href="https://kilifair-2026-navigator.vercel.app/">🌐 KILIFAIR</a> &nbsp;·&nbsp;
+<a href="https://github.com/davies-tz/Microfonance">🌐 Microfinance</a> &nbsp;·&nbsp;
+<a href="https://github.com/davies-tz/Church-ERP">🌐 Church ERP</a>
+</p>
 
 <details>
 <summary>🧪 Mobile money fraud scoring · Python example</summary>
